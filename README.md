@@ -1,6 +1,12 @@
 # Vellum
 
+<img width="392" height="255" alt="image" src="https://github.com/user-attachments/assets/f91ac5a5-4de8-4507-8a0e-2d81eee371c0" />
+
 **Vellum** is a standalone, offline-first PDF and document utility for Windows 11, Android, and Web. Every operation runs locally on your device with no cloud uploads, accounts, network requests, or subscriptions.
+
+# VirusTotal 
+
+PC
 
 ## Features
 
