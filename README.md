@@ -2,7 +2,7 @@
 
 <img width="406" height="262" alt="image" src="https://github.com/user-attachments/assets/e94ed573-e0f3-4cf7-8853-c76ab106a481" />
 
-**Vellum** is a standalone, offline-first PDF and document utility for Windows 11, Android, and Web. Every operation runs locally on your device with no cloud uploads, accounts, network requests, or subscriptions.
+**Vellum** is a standalone, offline-first PDF and document utility for Windows, macOS, Linux, Android, iPhone/iPad, and Web. Every operation runs locally on your device with no cloud uploads, accounts, network requests, or subscriptions.
 
 ## Features
 
@@ -30,6 +30,11 @@
 - **Flatten & Lock PDF**: Inspect interactive AcroForm fields, annotations, and XMP streams, then permanently flatten and lock forms before distribution.
 - **Privacy & Metadata**: Inspect, edit, or permanently strip hidden PDF author/software properties, embedded XMP XML streams, and JPEG EXIF headers.
 
-## Author
+## Automated Builds (Windows, macOS, Linux, Android & iPhone)
 
-Copyright (c) 2026 **Teststar217**.
+Pushing to `main` (or running **Build Windows, macOS, Linux, Android & iOS** under GitHub **Actions**) automatically compiles and uploads installers directly to **Releases**:
+- `Vellum-1.0.0-Setup.exe` & `Vellum-1.0.0-Portable.exe` (Windows)
+- `Vellum-1.0.0-macOS.dmg` & `Vellum-1.0.0-macOS.zip` (macOS Universal)
+- `Vellum-1.0.0-Linux.AppImage` & `Vellum-1.0.0-Linux.deb` (Linux)
+- `Vellum-1.0.0-Android.apk` (Android)
+- `Vellum-1.0.0-iOS-Unsigned.ipa` (iPhone / iPad sideloadable IPA, plus Safari **Add to Home Screen** offline PWA support)
