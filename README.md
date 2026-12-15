@@ -4,6 +4,24 @@
 
 **Vellum** is a standalone, offline-first PDF and document utility for Windows, macOS, Linux, Android, iPhone/iPad, and Web. Every operation runs locally on your device with no cloud uploads, accounts, network requests, or subscriptions.
 
+**Download Guide**
+Vellum-1.0.0-Android.apk is for Android Users
+
+Vellum-1.0.0-iOS-Unsigned.ipa is for iPhone Users
+
+**How to Open & Install on iPhone / iPad**
+Open Safari on your iPhone or iPad.
+Go to https://teststar217.github.io/Vellum/
+Tap the Share button (the box with the arrow pointing up at the bottom).
+Tap Add to Home Screen, then tap Add.
+Vellum is now installed on your home screen with its custom icon—it launches full screen and runs 100% offline with no weekly certificate re-signing.
+
+Vellum-1.0.0-Linux.AppImage and Vellum-1.0.0-Linux.deb is for Linux Users
+
+Vellum-1.0.0-macOS.dmg and Vellum-1.0.0-macOS.zip is for MacOS Users
+
+Vellum-1.0.0-Setup.exe and Vellum-1.0.0-Portable.exe is for Windows Users
+
 ## Features
 
 ### Document Basics
