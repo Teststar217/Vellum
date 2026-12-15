@@ -29,8 +29,3 @@
 - **Watermark Pages**: Stamp diagonal labels (`CONFIDENTIAL`, `DRAFT`, `PAID`, or custom text) across every page with live preview.
 - **Flatten & Lock PDF**: Inspect interactive AcroForm fields, annotations, and XMP streams, then permanently flatten and lock forms before distribution.
 - **Privacy & Metadata**: Inspect, edit, or permanently strip hidden PDF author/software properties, embedded XMP XML streams, and JPEG EXIF headers.
-- `Vellum-1.0.0-Setup.exe` & `Vellum-1.0.0-Portable.exe` (Windows)
-- `Vellum-1.0.0-macOS.dmg` & `Vellum-1.0.0-macOS.zip` (macOS Universal)
-- `Vellum-1.0.0-Linux.AppImage` & `Vellum-1.0.0-Linux.deb` (Linux)
-- `Vellum-1.0.0-Android.apk` (Android)
-- `Vellum-1.0.0-iOS-Unsigned.ipa` (iPhone / iPad sideloadable IPA, plus Safari **Add to Home Screen** offline PWA support)
