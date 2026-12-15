@@ -47,3 +47,9 @@ Vellum-1.0.0-Setup.exe and Vellum-1.0.0-Portable.exe is for Windows Users
 - **Watermark Pages**: Stamp diagonal labels (`CONFIDENTIAL`, `DRAFT`, `PAID`, or custom text) across every page with live preview.
 - **Flatten & Lock PDF**: Inspect interactive AcroForm fields, annotations, and XMP streams, then permanently flatten and lock forms before distribution.
 - **Privacy & Metadata**: Inspect, edit, or permanently strip hidden PDF author/software properties, embedded XMP XML streams, and JPEG EXIF headers.
+
+## Design
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2fbf2c68-346c-4e6b-bf4a-09835a0e40fb" />
+
+
