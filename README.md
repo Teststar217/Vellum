@@ -11,7 +11,10 @@ Vellum-1.0.0-iOS-Unsigned.ipa is for iPhone Users
 
 **How to Open & Install on iPhone / iPad**
 Open Safari on your iPhone or iPad.
-Go to https://teststar217.github.io/Vellum/
+Go to
+
+# https://teststar217.github.io/Vellum/ #
+
 Tap the Share button (the box with the arrow pointing up at the bottom).
 Tap Add to Home Screen, then tap Add.
 Vellum is now installed on your home screen with its custom icon—it launches full screen and runs 100% offline with no weekly certificate re-signing.
