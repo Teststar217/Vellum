@@ -27,8 +27,6 @@ Vellum-1.0.0-Setup.exe and Vellum-1.0.0-Portable.exe is for Windows Users
 
 ## Features
 
-## Features
-
 ### Document Basics
 - **Merge & Organize**: Combine multiple PDFs and images, insert blank separator pages, reverse page order, rotate sheets, drag to reorder, and export a single PDF.
 - **Compress PDF**: Reduce oversized PDFs by quality preset or target an exact KB upload limit (`150 KB`, `250 KB`, `500 KB`, or custom).
