@@ -27,6 +27,8 @@ Vellum-1.0.0-Setup.exe and Vellum-1.0.0-Portable.exe is for Windows Users
 
 ## Features
 
+## Features
+
 ### Document Basics
 - **Merge & Organize**: Combine multiple PDFs and images, insert blank separator pages, reverse page order, rotate sheets, drag to reorder, and export a single PDF.
 - **Compress PDF**: Reduce oversized PDFs by quality preset or target an exact KB upload limit (`150 KB`, `250 KB`, `500 KB`, or custom).
@@ -36,6 +38,8 @@ Vellum-1.0.0-Setup.exe and Vellum-1.0.0-Portable.exe is for Windows Users
 - **Booklet & N-Up Print**: Impose pages into 2-up handouts, 4-up grids, or saddle-stitch foldable booklets on A4 or US Letter sheets.
 - **Crop & Page Size**: Visually trim scanner borders or standardize mixed sheets cleanly to A4 or US Letter.
 - **Extract Text**: Pull selectable text from PDF pages with live word and character counts, copy to clipboard, export `.txt` / `.md`, or send directly into the Memo & Paper Publisher.
+- **Word & PDF Editor**: Add or patch text, divider lines, custom margins, and cover sheets onto existing PDFs or draft Word-style documents with live preview.
+- **Convert to PDF**: Convert PowerPoint (`.pptx`, `.ppt`), Word (`.docx`, `.doc`), spreadsheet tables (`.csv`, `.tsv`), and notes (`.md`, `.rtf`, `.html`, `.txt`) into publication-ready PDFs offline.
 - **Fill & Annotate**: Edit native fillable AcroForm fields, type freeform text, insert dates, place checkmarks (`✓`) or crosses (`✕`), and draw translucent highlights.
 - **Sign Document**: Draw or type a signature, drag it cleanly into position, and embed it onto any PDF page.
 
